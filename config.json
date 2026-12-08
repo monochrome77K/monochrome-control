@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "revision": "0",
+  "updated_at": "",
+  "app_enabled": true,
+  "minimum_version_code": 1,
+  "release_url": "",
+  "theme": {
+    "background_color": "#000000",
+    "surface_color": "#171717",
+    "accent_color": "#FFFFFF",
+    "text_color": "#FFFFFF",
+    "muted_color": "#8A8A8A"
+  },
+  "message": {
+    "enabled": false,
+    "type": "welcome",
+    "title": "",
+    "body": ""
+  },
+  "blocked_installation_hashes": []
+}
