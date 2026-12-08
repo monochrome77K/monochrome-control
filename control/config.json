@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "1796773861429",
-  "updated_at": "2026-12-08T23:53:36Z",
+  "updated_at": "2026-12-08T23:53:54Z",
   "app_enabled": true,
   "minimum_version_code": 1,
   "release_url": "",
@@ -13,10 +13,10 @@
     "muted_color": "#A88788"
   },
   "message": {
-    "enabled": true,
-    "type": "maintenance",
-    "title": "صيانة",
-    "body": "مرحبا هنالك صيانة"
+    "enabled": false,
+    "type": "welcome",
+    "title": "",
+    "body": ""
   },
   "blocked_installation_hashes": []
 }
