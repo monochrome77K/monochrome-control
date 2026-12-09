@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "1796773861429",
-  "updated_at": "2026-12-08T23:55:02Z",
+  "updated_at": "2026-12-09T00:07:48Z",
   "app_enabled": true,
   "minimum_version_code": 1,
   "release_url": "",
@@ -18,7 +18,5 @@
     "title": "",
     "body": ""
   },
-  "blocked_installation_hashes": [
-    "4b4d50b86564c79c2d4c917f1a9e1b7051bcab87231e89abc9d489129901a213"
-  ]
+  "blocked_installation_hashes": []
 }
