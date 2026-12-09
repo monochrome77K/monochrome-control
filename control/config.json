@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "1796818608151",
-  "updated_at": "2026-12-09T12:16:48Z",
+  "updated_at": "2026-12-09T12:17:18Z",
   "app_enabled": true,
   "minimum_version_code": 2,
   "release_url": "https:\/\/github.com\/monochrome77K\/monochrome-control\/releases\/download\/v2\/Monochrome_2.0.apk",
@@ -13,10 +13,10 @@
     "muted_color": "#86A393"
   },
   "message": {
-    "enabled": true,
-    "type": "warning",
+    "enabled": false,
+    "type": "welcome",
     "title": "",
-    "body": "يجب عليك تسجيل الخروج"
+    "body": ""
   },
   "blocked_installation_hashes": []
 }
