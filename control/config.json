@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "revision": "1796773861429",
-  "updated_at": "2026-12-09T11:52:00Z",
-  "app_enabled": false,
+  "updated_at": "2026-12-09T11:52:30Z",
+  "app_enabled": true,
   "minimum_version_code": 2,
   "release_url": "https:\/\/github.com\/monochrome77K\/monochrome-control\/releases\/download\/v2\/Monochrome_2.0.apk",
   "theme": {
@@ -14,7 +14,7 @@
   },
   "message": {
     "enabled": false,
-    "type": "maintenance",
+    "type": "welcome",
     "title": "",
     "body": ""
   },
