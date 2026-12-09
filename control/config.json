@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "revision": "1796818566419",
-  "updated_at": "2026-12-09T12:16:06Z",
+  "updated_at": "2026-12-09T12:16:22Z",
   "app_enabled": true,
   "minimum_version_code": 2,
   "release_url": "https:\/\/github.com\/monochrome77K\/monochrome-control\/releases\/download\/v2\/Monochrome_2.0.apk",
   "theme": {
-    "background_color": "#07111F",
-    "surface_color": "#12223A",
-    "accent_color": "#5EB3FF",
-    "text_color": "#EAF4FF",
-    "muted_color": "#8499B3"
+    "background_color": "#06120C",
+    "surface_color": "#102318",
+    "accent_color": "#4ADE80",
+    "text_color": "#ECFDF3",
+    "muted_color": "#86A393"
   },
   "message": {
     "enabled": true,
