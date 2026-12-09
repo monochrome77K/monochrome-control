@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "revision": "1796773861429",
-  "updated_at": "2026-12-09T00:07:48Z",
+  "updated_at": "2026-12-09T00:07:56Z",
   "app_enabled": true,
   "minimum_version_code": 1,
   "release_url": "",
   "theme": {
-    "background_color": "#120607",
-    "surface_color": "#261012",
-    "accent_color": "#FF5A5F",
-    "text_color": "#FFECEC",
-    "muted_color": "#A88788"
+    "background_color": "#06120C",
+    "surface_color": "#102318",
+    "accent_color": "#4ADE80",
+    "text_color": "#ECFDF3",
+    "muted_color": "#86A393"
   },
   "message": {
     "enabled": false,
